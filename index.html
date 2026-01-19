@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sage's Personal Portfolio Website</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .dark-mode-toggle {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            padding: 10px 20px;
+            background: #333;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 0.9rem;
+            border-radius: 5px;
+        }
+
+        .dark-mode-toggle:hover {
+            background: #555;
+        }
+
+        body.dark-mode .dark-mode-toggle {
+            background: white;
+            color: black;
+        }
+
+        body.dark-mode .dark-mode-toggle:hover {
+            background: #ddd;
+        }
+
+        .linkedin-link {
+            color: blue;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: opacity 0.3s ease;
+            display: block;
+            margin-top: 10px;
+        }
+
+        .linkedin-link:hover {
+            opacity: 0.7;
+        }
+
+        body.dark-mode .linkedin-link {
+            color: #4a9eff;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            font-size: 2rem;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        h2 {
+            text-align: left;
+            color: #333;
+            font-weight: 300;
+            margin: 15px 0;
+        }
+
+        h3 {
+            text-align: left;
+            color: #333;
+            font-weight: 300;
+            margin: 15px 0;
+        }
+
+        body.dark-mode {
+            background: black;
+            color: white;
+        }
+
+        body.dark-mode h1,
+        body.dark-mode h2,
+        body.dark-mode h3 {
+            color: white;
+        }
+
+        img {
+            display: block;
+            margin: 0 auto;
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .content-box {
+            border: 1px solid black;
+            padding: 30px;
+            max-width: 800px;
+            margin: 40px auto;
+            width: 100%;
+        }
+
+        body.dark-mode .content-box {
+            border-color: white;
+        }
+
+        .header-section {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .header-section h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        .header-section .subtitle {
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+            color: #666;
+        }
+
+        body.dark-mode .header-section .subtitle {
+            color: #ccc;
+        }
+
+        .contact-info {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section h2 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            text-align: left;
+            font-weight: 400;
+        }
+
+        .section-content {
+            margin-left: 0;
+            line-height: 1.8;
+        }
+
+        .section-item {
+            margin-bottom: 15px;
+        }
+
+        .section-item strong {
+            font-weight: 500;
+        }
+
+        .project-item {
+            margin-bottom: 10px;
+        }
+
+        .skills-list {
+            line-height: 1.8;
+        }
+    </style>
+</head>
+
+<body>
+    <button class="dark-mode-toggle" onclick="toggleDarkMode()">Dark Mode</button>
+    <h1>Sage's Personal Portfolio Website</h1>
+    <h2>Hello, my name is Sage Osborne. I am a Management Information Systems student at the University of Alabama.</h2>
+    <img src="SageOsborneProHeadshot.webp" alt="headshot photo">
+
+    <div class="content-box">
+        <div class="header-section">
+            <h1>Sage Rain Osborne</h1>
+            <a href="https://www.linkedin.com/in/sagerosborne" target="_blank" class="linkedin-link">LinkedIn</a>
+        </div>
+
+        <div class="contact-info">
+            srosborne@crimson.ua.edu | 205-239-0103
+        </div>
+
+        <div class="resume">
+
+            <section>
+                <h2>Education</h2>
+                <p>
+                    <strong>Bachelor of Science</strong>, May 2028<br>
+                    The University of Alabama, Culverhouse College of Business, Tuscaloosa, AL
+                </p>
+                <p>
+                    Major: Management Information Systems<br>
+                    GPA: 3.3
+                </p>
+            </section>
+
+            <section>
+                <h2>Work Experience</h2>
+
+                <article>
+                    <h3>Cashier</h3>
+                    <p>
+                        Publix, Tuscaloosa, AL<br>
+                        <em>June 2025 – Present</em>
+                    </p>
+                    <ul>
+                        <li>Trained fellow employees on proper operation and cleaning of floor maintenance equipment
+                        </li>
+                        <li>Provided friendly and efficient customer service in a fast-paced grocery environment</li>
+                        <li>Accurately handled cash, credit, and digital transactions while maintaining attention to
+                            detail</li>
+                    </ul>
+                </article>
+
+                <article>
+                    <h3>Cashier / Meat Associate</h3>
+                    <p>
+                        Winn Dixie, Tuscaloosa, AL<br>
+                        <em>July 2020 – August 2024</em>
+                    </p>
+                    <ul>
+                        <li>Delivered high-quality customer service in a high-volume retail environment</li>
+                        <li>Assisted customers with product selection and inquiries</li>
+                        <li>Trained new employees on department procedures and safety protocols</li>
+                        <li>Followed food safety and sanitation standards</li>
+                        <li>Demonstrated reliability through long-term employment and scheduling flexibility</li>
+                    </ul>
+                </article>
+
+            </section>
+
+            <section>
+                <h2>Projects</h2>
+                <ul>
+                    <li>Built a personal portfolio website using HTML, CSS, and JavaScript</li>
+                    <li>Implemented a light/dark mode toggle with JavaScript to enhance user experience</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Technical Languages, Frameworks, and Tools</h2>
+                <p><strong>Languages:</strong> Python, JavaScript, HTML/CSS</p>
+                <p><strong>Operating Environments:</strong> macOS, MS Windows</p>
+                <p><strong>Business Tools:</strong> Visual Studio, Microsoft Excel</p>
+            </section>
+
+        </div>
+
+
+        <script>
+            function toggleDarkMode() {
+                document.body.classList.toggle('dark-mode');
+            }
+        </script>
+</body>
+
+</html>
